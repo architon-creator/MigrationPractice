@@ -1,0 +1,19 @@
+# Draft: values filled from the repo are marked (detected). Replace every TODO.
+repo_name: MigrationPractice            # (detected)
+base_branch: main                       # (detected)
+target_version: 8                       # TODO confirm (net8.0 was applied by the earlier run)
+solution_file: MigrationPractice.sln    # (detected)
+build_command: dotnet build -c Release
+test_command: dotnet test -c Release    # no test project exists yet
+coverage_command: none                  # TODO owner to confirm
+dependencies: TODO
+release_order: TODO
+database: none                          # TODO owner to confirm (none detected in repo)
+uat_platform: TODO
+nuget_sources: TODO
+data_classification: TODO
+owner: TODO
+security_approver: TODO
+change_ticket: TODO
+restricted_paths: TODO
+key_flows: TODO   # list of "flow: expected result"
